@@ -1,1 +1,1 @@
-#we will start writting the anhropic configuration code here
+#  we will start writting the anhropic configuration code here
